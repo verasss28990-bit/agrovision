@@ -1,0 +1,23 @@
+.placeholder-page {
+  text-align: center;
+}
+
+.placeholder-card {
+  margin-top: 2rem;
+  background: #faf5e6;
+  border-radius: 24px;
+  padding: 2rem;
+}
+
+.map-placeholder {
+  background: #e0e9dd;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  font-size: 1.3rem;
+  color: #2d5a3b;
+  border: 2px dashed #86b49a;
+  margin-bottom: 1rem;
+}

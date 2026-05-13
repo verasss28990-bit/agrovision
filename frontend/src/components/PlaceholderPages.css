@@ -1,0 +1,40 @@
+.error-card {
+  background: #ffe6e6;
+  border-left: 5px solid #d32f2f;
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  margin-top: 1rem;
+  color: #b71c1c;
+}
+.loading {
+  margin-top: 1rem;
+  font-style: italic;
+  color: #5b8c6f;
+  text-align: center;
+}
+.data-card {
+  background: #f9f7f0;
+  border-radius: 24px;
+  padding: 1rem 1.5rem;
+  margin-top: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border: 1px solid #e0dbcce0;
+}
+.soil-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+.soil-table th, .soil-table td {
+  border-bottom: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+.soil-table th {
+  background-color: #e9f3ec;
+}
+.note {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 0.5rem;
+}

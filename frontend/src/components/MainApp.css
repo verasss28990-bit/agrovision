@@ -1,0 +1,11 @@
+.main-app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.content-area {
+  flex: 1;
+  padding: 2rem;
+  background: #fef9e8;
+  overflow-y: auto;
+}

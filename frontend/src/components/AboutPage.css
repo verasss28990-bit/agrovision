@@ -1,0 +1,30 @@
+.page {
+  background: white;
+  border-radius: 32px;
+  padding: 2rem;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.05);
+}
+
+.about-page h2 {
+  color: #1e4a2f;
+  margin-bottom: 1.5rem;
+  font-size: 1.9rem;
+}
+
+.content-section p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin: 1rem 0;
+  color: #2d3e32;
+}
+
+.content-section .image-placeholder {
+  background: #d9e6d4;
+  border-radius: 24px;
+  padding: 2rem;
+  margin: 1.5rem 0;
+  border: 2px dashed #2e7d5e;
+  font-size: 1.2rem;
+  text-align: center;
+  color: #2c5e3f;
+}
